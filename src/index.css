@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #d2c8b0;
+    font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+    overflow: hidden;
+    user-select: none;
+  }
+}
+
+/* Custom Scrollbar for Natural Tones */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1510;
+  border: 1px solid rgba(210, 200, 176, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #28211a;
+}

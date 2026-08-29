@@ -1,0 +1,6 @@
+{
+  "name": "First Person Horror 20 Floors",
+  "description": "Procedurally generated 20-floor 3D horror survival game with silent shadow monsters, sanity decay in darkness, stress glitch UI, equipable survival items, audio engine, and floor quests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
